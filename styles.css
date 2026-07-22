@@ -1,0 +1,236 @@
+/* Ерөнхий тохиргоо */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    color: #2d3748;
+    line-height: 1.7;
+    background-color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Навигэйшн цэс */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color: transparent;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.navbar.scrolled {
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    backdrop-filter: blur(5px);
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2b6cb0;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #2b6cb0;
+}
+
+/* Нүүр хэсэг (Hero) */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #ebf8ff 0%, #bee3f8 100%);
+    padding: 0 20px;
+    margin-top: -74px;
+}
+
+.hero-content h1 {
+    font-size: 44px;
+    margin-bottom: 15px;
+    color: #1a202c;
+}
+
+.hero-content .highlight {
+    color: #2b6cb0;
+}
+
+#typing-text {
+    font-size: 26px;
+    color: #4a5568;
+    margin-bottom: 15px;
+    font-weight: 600;
+    min-height: 38px;
+}
+
+.sub-hero {
+    font-size: 18px;
+    color: #4a5568;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: #2b6cb0;
+    color: #fff;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 4px 14px rgba(43, 108, 176, 0.4);
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #2c5282;
+    transform: translateY(-2px);
+}
+
+/* Секшнүүд */
+.section {
+    padding: 100px 15%;
+    text-align: center;
+}
+
+.bg-light {
+    background-color: #f7fafc;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #1a202c;
+}
+
+.section-desc {
+    font-size: 18px;
+    color: #4a5568;
+    margin-bottom: 40px;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 18px;
+    color: #4a5568;
+}
+
+/* Төслийн картууд */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: left;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.project-card .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #2d3748;
+}
+
+/* Хобби */
+.hobby-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.hobby-item {
+    background-color: #edf2f7;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+/* Ирээдүй */
+.future-content {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 19px;
+    color: #4a5568;
+}
+
+.highlight-un {
+    color: #c53030;
+    font-weight: bold;
+}
+
+/* Хөл хэсэг */
+footer {
+    background-color: #1a202c;
+    color: #a0aec0;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
+
+/* Гар утас */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        background-color: #ffffff;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    #typing-text {
+        font-size: 20px;
+    }
+    .section {
+        padding: 60px 8%;
+    }
+}
